@@ -5,15 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "jest",
-    "test:coverage": "jest --coverage"
-  },
-  "jest": {
-    "collectCoverageFrom": [
-      "app.js",
-      "server.js",
-      "{boundary,control,entity,persistence}/**/*.js"
-    ]
+    "test": "jest"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
