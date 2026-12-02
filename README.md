@@ -1,5 +1,5 @@
 
-# Guía de trabajo colaborativo - MiMundoUPN
+# MiMundoUPN - Motor de Rutas y Orientación Universitaria
 
 ## 1. Objetivo
 
